@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Registration Page Test Suite" parallel="false" verbose="1">
+    
+    <test name="Registration Page Tests">
+        <classes>
+            <class name="tests.RegistrationPageTest">
+                <methods>
+                    <include name="validRegistrationTest"/>
+                    <include name="verifyUserAlreadyExistsErrorMessage"/>
+                    <include name="verifyErrorMessageForInvalidEmailFormat"/>
+                    <include name="verifyErrorMessageForPasswordMismatch"/>
+                    <include name="verifyTermsAndConditionsMustBeAccepted"/>
+                    <include name="phoneNumberValidationTest"/>
+                    <include name="verifyErrorMessageForEmptyPhoneNumberField"/>
+                    <include name="verifyEmptyFieldErrors"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+</suite>

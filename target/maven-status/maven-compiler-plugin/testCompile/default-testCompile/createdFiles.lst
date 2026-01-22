@@ -1,0 +1,5 @@
+base\BaseTest.class
+dataprovider\DataProviders.class
+utils\WaitUtil.class
+pages\RegistrationPage.class
+tests\RegistrationPageTest.class
